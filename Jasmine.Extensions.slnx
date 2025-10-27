@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Jasmine.API/Jasmine.API.csproj" />
+  <Project Path="Jasmine.Extensions/Jasmine.Extensions.csproj" />
+</Solution>

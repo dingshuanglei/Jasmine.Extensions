@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <GenerateDocumentationFile>False</GenerateDocumentationFile>
+    <ProduceReferenceAssembly>False</ProduceReferenceAssembly>
+    <SignAssembly>False</SignAssembly>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <Authors>dingshuanglei</Authors>
+    <Title>Jasmine.Extensions</Title>
+    <Version>1.0.0</Version>
+    <PackageProjectUrl>https://gitee.com/</PackageProjectUrl>
+  </PropertyGroup>
+
+</Project>
